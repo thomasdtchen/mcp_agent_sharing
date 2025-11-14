@@ -1,0 +1,50 @@
+1 what is an AI Agent? 
+
+An agent is a system that can complete tasks (workflow) on behalf of users with high independence. 
+It understands the user's goals, autonomously selects the path of action, and uses external tools to perform tasks. 
+To put it simply, it is an "AI that can assist with tasks," rather than just a "chatbot."
+
+The grows of AI Agent
+
+2 AI Agent Design
+A standard agent system consists of three parts: 
+Model：It is responsible for understanding tasks, reasoning and decision-making. 
+Tools：Allow agents to interact with the outside world （database, API, file system）. 
+Instructions：Defines how the agent should perform the workflow.
+
+
+3. Orchestration of agents 
+Orchestration is the "organizational structure" of an intelligent body. 
+1. Single agent system (Single-agent system) 
+The most basic form: an agent, multiple tools, in the loop to perform tasks. 
+Pros: 
+It is simple; 
+Easy to maintain; 
+Ideal for small-scale automation. 
+
+2. Multi-agent system 
+(1) Manager Pattern 
+A central agent (Manager) coordinates multiple sub-agents. For example: translation agent, analysis agent, report agent. 
+
+(2) Decentralized Pattern 
+Each agent is an independent node and collaborates with each other through a "handoff" mechanism. 
+For example, in the customer service system, the diversion agent determines the type of problem, and transfers the task to the after-sales or technical support agent. 
+
+4. Guardrails
+A smart object without a guardrail is like a driverless car without brakes. 
+The function of the guard rail is to limit the boundaries of the behavior of the intelligent body, ensuring safety, compliance, and stability. 
+Common types: 
+Security Classifier : Detect jailbreak , prompt injection ； 
+PII Filters : Prevent privacy leaks ； 
+Tool safety classification : restrict high-risk operations ； 
+Output validation : Ensure that the generated content is legal ； 
+Man-in-the-loop trigger : Allow humans to take over in the event of a failure or high-risk mission . 
+
+
+What is MCP?
+
+What have I tried for MCP & Agent in HSBC?
+
+
+
+---------------------------------------------------
